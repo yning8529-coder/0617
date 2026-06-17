@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aurora Coffee | 極致精品咖啡，喚醒晨光的溫度</title>
+  <meta name="description" content="Aurora Coffee 致力於提供高品質單品產地咖啡豆，強調直接貿易、產地溯源與永續經營理念。融合簡約 Apple 官網級設計美學，為您帶來極致的咖啡感官饗宴。">
+  <!-- CSS Link -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- 1. Header (Sticky Navbar with Glassmorphism) -->
+  <header id="main-header">
+    <div class="container">
+      <!-- Logo -->
+      <a href="index.html" class="logo" id="header-logo">
+        <svg class="logo-icon" viewBox="0 0 24 24">
+          <path d="M18 8h1a4 4 0 0 1 0 8h-1" stroke-width="2" stroke-linecap="round"/>
+          <path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z" stroke-width="2"/>
+          <path d="M6 1v3M10 1v3M14 1v3" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+        <span>Aurora Coffee</span>
+      </a>
+
+      <!-- Desktop Nav Menu -->
+      <nav class="nav-menu" id="desktop-nav">
+        <a href="index.html" class="nav-link active">首頁</a>
+        <a href="about.html" class="nav-link">品牌故事</a>
+        <a href="products.html" class="nav-link">商品介紹</a>
+        <a href="news.html" class="nav-link">最新消息</a>
+        <a href="contact.html" class="nav-link">聯絡我們</a>
+      </nav>
+
+      <!-- Cart Icon & Mobile Hamburg Toggle -->
+      <div class="header-actions">
+        <div class="cart-icon-wrapper" id="cart-btn" title="查看購物車">
+          <svg class="cart-icon" viewBox="0 0 24 24">
+            <circle cx="9" cy="21" r="1"/>
+            <circle cx="20" cy="21" r="1"/>
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+          </svg>
+          <span class="cart-count" style="display: none;">0</span>
+        </div>
+
+        <div class="hamburger" id="nav-toggle" aria-label="切換選單">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Sidebar -->
+  <nav class="mobile-menu" id="mobile-nav">
+    <a href="index.html" class="nav-link active">首頁</a>
+    <a href="about.html" class="nav-link">品牌故事</a>
+    <a href="products.html" class="nav-link">商品介紹</a>
+    <a href="news.html" class="nav-link">最新消息</a>
+    <a href="contact.html" class="nav-link">聯絡我們</a>
+  </nav>
+
+  <!-- 2. Hero Banner Section -->
+  <section class="hero" style="background-image: url('https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&q=80&w=1600');" id="hero-section">
+    <div class="hero-overlay"></div>
+    <div class="container">
+      <div class="hero-content animate-on-scroll animate-slide-up visible">
+        <h1 class="hero-title">一杯咖啡，<br>喚醒晨光的溫度</h1>
+        <p class="hero-subtitle">Aurora Coffee 嚴選全球頂級產地單品豆，以永續理念手工烘焙，為熱愛生活與品味的您，萃取純粹的感官時光。</p>
+        <div class="hero-btns">
+          <a href="products.html" class="btn btn-primary" id="hero-cta-primary">
+            立即選購商品
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </a>
+          <a href="about.html" class="btn hero-btn-secondary" id="hero-cta-secondary">探索品牌故事</a>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Scroll Down indicator -->
+    <div class="scroll-indicator" onclick="document.getElementById('brand-intro').scrollIntoView({behavior: 'smooth'})">
+      <span>Scroll Down</span>
+      <svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+        <path d="M12 5v14M19 12l-7 7-7-7"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- 3. Brand Introduction Section -->
+  <section class="section section-bg-white" id="brand-intro">
+    <div class="container">
+      <div class="feature-block grid-2">
+        <div class="feature-image-wrapper animate-on-scroll animate-slide-right">
+          <img src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?auto=format&fit=crop&q=80&w=800" alt="Aurora Coffee 產地咖啡豆">
+          <div class="feature-badge">100% 產地直接貿易</div>
+        </div>
+        
+        <div class="feature-content animate-on-scroll animate-slide-left">
+          <span class="section-tag">Pure & Sustainable</span>
+          <h2 class="section-title">源自莊園，歸於永續</h2>
+          <p>我們深信，一杯完美的精品咖啡應當承載對大自然的敬畏與對農民的關懷。Aurora Coffee 越過中間商，直接與埃塞俄比亞、哥倫比亞等高海拔產區的小農建立直接貿易契作。</p>
+          <p>每一顆咖啡豆，都經過雙手嚴格挑選與適溫慢烘，完整展現產區獨一無二的風土個性（Terroir）。包裝均使用 100% 可自然降解環保紙材，在追尋風味極致的道路上，我們與地球並肩同行。</p>
+          
+          <div class="feature-highlights">
+            <div class="highlight-item">
+              <svg class="highlight-icon" viewBox="0 0 24 24">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+              </svg>
+              <div class="highlight-text">
+                <h4 class="highlight-title">安全溯源</h4>
+                <p class="highlight-desc">包裝附有完整莊園履歷，公開透明。</p>
+              </div>
+            </div>
+            <div class="highlight-item">
+              <svg class="highlight-icon" viewBox="0 0 24 24">
+                <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+              </svg>
+              <div class="highlight-text">
+                <h4 class="highlight-title">工匠烘焙</h4>
+                <p class="highlight-desc">首席烘豆師手工精焙，釋放飽滿層次。</p>
+              </div>
+            </div>
+          </div>
+          
+          <a href="about.html" class="btn-text">
+            深入了解我們的承諾
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Featured Products Showcase Section -->
+  <section class="section section-bg-cream" id="featured-products">
+    <div class="container">
+      <div class="section-header text-center animate-on-scroll animate-slide-up">
+        <span class="section-tag">Best Sellers</span>
+        <h2 class="section-title">經典精選商品</h2>
+        <p class="section-desc">為您推薦本店人氣最高的三款精品咖啡，帶您開啟一場非凡的味覺漫遊。</p>
+      </div>
+
+      <div class="products-grid grid-3">
+        <!-- Card 1 -->
+        <div class="product-card animate-on-scroll animate-slide-up" data-category="single-origin">
+          <div class="product-image-container">
+            <span class="product-badge">熱銷人氣款</span>
+            <img class="product-image" src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&q=80&w=600" alt="哥倫比亞單品咖啡">
+            <span class="product-origin">
+              <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/><path d="M2 12h20"/></svg>
+              哥倫比亞蕙蘭產區
+            </span>
+          </div>
+          <div class="product-info">
+            <h3 class="product-title">哥倫比亞單品咖啡</h3>
+            <p class="product-description">中度烘焙。散發迷人的黑巧克力苦甜感與焦糖香，尾韻帶有核桃般堅果香氣與柔和蘋果酸。</p>
+            <div class="product-footer">
+              <span class="product-price">480</span>
+              <button class="btn-buy" aria-label="加入購物車">
+                <svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="product-card animate-on-scroll animate-slide-up" style="transition-delay: 0.1s;" data-category="single-origin">
+          <div class="product-image-container">
+            <span class="product-badge">產地極薦</span>
+            <img class="product-image" src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&q=80&w=600" alt="衣索比亞耶加雪菲">
+            <span class="product-origin">
+              <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/><path d="M2 12h20"/></svg>
+              衣索比亞契作莊園
+            </span>
+          </div>
+          <div class="product-info">
+            <h3 class="product-title">衣索比亞耶加雪菲</h3>
+            <p class="product-description">淺度水洗。精緻的茉莉花香與檸檬草清香交織，入口帶有檸檬、柑橘的明亮酸質，口感清爽如茶。</p>
+            <div class="product-footer">
+              <span class="product-price">520</span>
+              <button class="btn-buy" aria-label="加入購物車">
+                <svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="product-card animate-on-scroll animate-slide-up" style="transition-delay: 0.2s;" data-category="ready-to-drink">
+          <div class="product-image-container">
+            <span class="product-badge">夏日熱銷</span>
+            <img class="product-image" src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&q=80&w=600" alt="低溫滴濾冷萃咖啡">
+            <span class="product-origin">
+              <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/><path d="M2 12h20"/></svg>
+              18小時低溫浸潤
+            </span>
+          </div>
+          <div class="product-info">
+            <h3 class="product-title">冷萃咖啡</h3>
+            <p class="product-description">嚴選衣索比亞冷萃豆。經18小時低溫慢速萃取，口感溫潤滑順，帶有豐富發酵果香與可可尾韻。</p>
+            <div class="product-footer">
+              <span class="product-price">180</span>
+              <button class="btn-buy" aria-label="加入購物車">
+                <svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="text-center" style="margin-top: 50px;">
+        <a href="products.html" class="btn btn-secondary">瀏覽全部商品</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Customer Testimonials Section -->
+  <section class="section section-bg-white" id="testimonials">
+    <div class="container">
+      <div class="section-header text-center animate-on-scroll animate-slide-up">
+        <span class="section-tag">Reviews</span>
+        <h2 class="section-title">顧客真實評價</h2>
+        <p class="section-desc">來自全台咖啡愛好者與生活品味人士的真實反饋，感謝您的陪伴與喜愛。</p>
+      </div>
+
+      <div class="testimonials-grid grid-3">
+        <!-- Testimonial 1 -->
+        <div class="testimonial-card animate-on-scroll animate-slide-up">
+          <svg class="quote-icon" viewBox="0 0 24 24"><path d="M3 21h3a3 3 0 0 0 3-3v-6H3v9zm12 0h3a3 3 0 0 0 3-3v-6h-6v9z"/></svg>
+          <div class="star-rating">
+            <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <p class="testimonial-text">「衣索比亞耶加雪菲簡直太驚艷了！一打開袋子，茉莉花的清香撲鼻而來。手沖之後入口明亮微酸，口感純淨乾淨，就像在品茶一樣。包裝袋質感也很棒，大推！」</p>
+          <div class="testimonial-user">
+            <img class="user-avatar" src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=150" alt="林小姐">
+            <div>
+              <h4 class="user-name">林家瑜</h4>
+              <span class="user-role">軟體設計師 / 手沖咖啡愛好者</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 2 -->
+        <div class="testimonial-card animate-on-scroll animate-slide-up" style="transition-delay: 0.1s;">
+          <svg class="quote-icon" viewBox="0 0 24 24"><path d="M3 21h3a3 3 0 0 0 3-3v-6H3v9zm12 0h3a3 3 0 0 0 3-3v-6h-6v9z"/></svg>
+          <div class="star-rating">
+            <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <p class="testimonial-text">「一直以來都很關注產地永續的議題，這家品牌直接跟莊園小農契作，甚至提撥經費改善他們的飲水系統，真的讓人敬佩。咖啡豆烘焙品質非常穩定，每天早晨一杯極具幸福感。」</p>
+          <div class="testimonial-user">
+            <img class="user-avatar" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=150" alt="張先生">
+            <div>
+              <h4 class="user-name">張凱文</h4>
+              <span class="user-role">工業設計總監</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 3 -->
+        <div class="testimonial-card animate-on-scroll animate-slide-up" style="transition-delay: 0.2s;">
+          <svg class="quote-icon" viewBox="0 0 24 24"><path d="M3 21h3a3 3 0 0 0 3-3v-6H3v9zm12 0h3a3 3 0 0 0 3-3v-6h-6v9z"/></svg>
+          <div class="star-rating">
+            <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg class="star-icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <p class="testimonial-text">「我是他們家瓶裝冷萃咖啡的忠實粉絲！工作日下午開一罐，滑順的低酸度與回甘的可可香，是我提神的首選。極簡乾淨的包裝設計也很符合我的美感標準。」</p>
+          <div class="testimonial-user">
+            <img class="user-avatar" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&q=80&w=150" alt="蘇小姐">
+            <div>
+              <h4 class="user-name">蘇雨涵</h4>
+              <span class="user-role">精品生活美學 Vlogger</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Latest News Preview Section -->
+  <section class="section section-bg-cream" id="home-news">
+    <div class="container">
+      <div class="section-header flex-between animate-on-scroll animate-slide-up" style="max-width: none; margin-bottom: 45px; flex-wrap: wrap; gap: 20px;">
+        <div>
+          <span class="section-tag">Updates</span>
+          <h2 class="section-title" style="margin-bottom: 0;">最新消息與知識分享</h2>
+        </div>
+        <a href="news.html" class="btn btn-secondary">閱讀更多文章</a>
+      </div>
+
+      <div class="news-grid grid-2">
+        <!-- News Article 1 -->
+        <a href="news.html?id=news-1" class="news-card animate-on-scroll animate-slide-right" data-category="new-products" data-id="news-1">
+          <div class="news-img-container">
+            <img class="news-img" src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&q=80&w=800" alt="新品上市：夏日限定冷萃豆登場">
+          </div>
+          <div class="news-info">
+            <div class="news-meta">
+              <span class="news-category">新品上市</span>
+              <span>•</span>
+              <span>2026-06-15</span>
+            </div>
+            <h3 class="news-title">新品上市：夏日限定冷萃豆登場</h3>
+            <p class="news-summary">專為炎炎夏日打造！精選衣索比亞西達摩高海拔豆款，採低溫慢焙工藝釋放純淨果香。本文介紹首席烘豆師的焙度秘笈與居家冷萃的沖泡指南。</p>
+            <div class="news-footer">
+              閱讀全文
+              <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </div>
+          </div>
+        </a>
+
+        <!-- News Article 2 -->
+        <a href="news.html?id=news-3" class="news-card animate-on-scroll animate-slide-left" data-category="brewing-tips" data-id="news-3">
+          <div class="news-img-container">
+            <img class="news-img" src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&q=80&w=800" alt="手沖咖啡黃金比例指南">
+          </div>
+          <div class="news-info">
+            <div class="news-meta">
+              <span class="news-category">沖泡技巧</span>
+              <span>•</span>
+              <span>2026-06-05</span>
+            </div>
+            <h3 class="news-title">沖泡技巧：手沖咖啡黃金比例指南</h3>
+            <p class="news-summary">想要在家沖出一杯平衡不苦澀的手沖精品咖啡？關鍵在於粉水比、溫度與時間的搭配。本篇為您拆解黃金1:15比例與三段式注水技巧。</p>
+            <div class="news-footer">
+              閱讀全文
+              <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Brand Block -->
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <svg class="logo-icon" viewBox="0 0 24 24">
+              <path d="M18 8h1a4 4 0 0 1 0 8h-1" stroke-width="2" stroke-linecap="round"/>
+              <path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z" stroke-width="2"/>
+              <path d="M6 1v3M10 1v3M14 1v3" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+            <span>Aurora Coffee</span>
+          </a>
+          <p class="footer-desc">極簡質感精品咖啡品牌。嚴選世界產地單品豆，堅持產地直接貿易與永續環境理念，為您的生活日常調配最純粹的溫暖。</p>
+          <div class="social-links">
+            <a href="#" class="social-btn" aria-label="Facebook">
+              <svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+            <a href="#" class="social-btn" aria-label="Instagram">
+              <svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37zM17.5 6.5h.01"/></svg>
+            </a>
+            <a href="#" class="social-btn" aria-label="YouTube">
+              <svg viewBox="0 0 24 24"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div>
+          <h4 class="footer-title">快速連結</h4>
+          <ul class="footer-links">
+            <li><a href="index.html" class="footer-link">首頁首頁</a></li>
+            <li><a href="about.html" class="footer-link">品牌故事</a></li>
+            <li><a href="products.html" class="footer-link">商品介紹</a></li>
+            <li><a href="news.html" class="footer-link">最新消息</a></li>
+            <li><a href="contact.html" class="footer-link">聯絡我們</a></li>
+          </ul>
+        </div>
+
+        <!-- Opening Hours / Contact Info -->
+        <div>
+          <h4 class="footer-title">聯絡資訊</h4>
+          <ul class="footer-info-list">
+            <li class="footer-info-item">
+              <svg viewBox="0 0 24 24"><path d="M12 2a8 8 0 0 0-8 8c0 5.25 8 12 8 12s8-6.75 8-12a8 8 0 0 0-8-8z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span>台北市大安區極簡路 85 號</span>
+            </li>
+            <li class="footer-info-item">
+              <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              <span>(02) 2345-6789</span>
+            </li>
+            <li class="footer-info-item">
+              <svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg>
+              <span>hello@auroracoffee.com</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Newsletter Subscription -->
+        <div>
+          <h4 class="footer-title">訂閱電子報</h4>
+          <p class="footer-newsletter-text">訂閱以獲取新品上市資訊、限時優惠與獨家精品咖啡知識分享。</p>
+          <form class="newsletter-form" onsubmit="event.preventDefault(); alert('感謝您的訂閱！我們將為您發送最新優惠。'); this.reset();">
+            <input type="email" class="newsletter-input" placeholder="您的 Email 地址" required aria-label="Email 地址">
+            <button type="submit" class="newsletter-btn" aria-label="訂閱">
+              <svg viewBox="0 0 24 24"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            </button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom text-center">
+        <p>&copy; 2026 Aurora Coffee. All Rights Reserved. Designed by Antigravity.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/main.js"></script>
+</body>
+</html>
